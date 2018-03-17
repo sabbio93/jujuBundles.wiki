@@ -1,0 +1,1 @@
+http://blog.naydenov.net/2015/11/deploying-openstack-on-maas-1-9-with-juju-network-setup/
